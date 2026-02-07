@@ -1,0 +1,17 @@
+torch
+torchvision
+
+numpy<2.5
+matplotlib
+pandas
+
+loguru
+
+joblib
+
+seaborn
+scikit-learn
+
+keras
+
+opencv-python
